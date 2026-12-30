@@ -126,16 +126,18 @@
   window.addEventListener('hashchange', resolveLegacySection);
 
   // News and publication cards share one request per Hugging Face resource.
-  const counters = [...document.querySelectorAll('[data-hf-count]')];
-  const refreshCount = async (path) => {
+  const resources = [...document.querySelectorAll('[data-hf-resource]')];
+  const refreshCounts = async (path) => {
     try {
       const response = await fetch(`https://huggingface.co/api/${path}`, { referrerPolicy: 'no-referrer' });
       if (!response.ok) return;
       const data = await response.json();
-      const count = path.startsWith('papers/') ? data.upvotes : data.likes;
-      if (!Number.isSafeInteger(count) || count < 0) return;
-      counters.forEach((node) => {
-        if (node.dataset.hfCount === path) node.textContent = String(count);
+      resources.forEach((resource) => {
+        if (resource.dataset.hfResource !== path) return;
+        resource.querySelectorAll('[data-hf-count]').forEach((node) => {
+          const count = data[node.dataset.hfCount];
+          if (Number.isSafeInteger(count) && count >= 0) node.textContent = count.toLocaleString('en-US');
+        });
       });
     } catch {
       // Keep the verified counts in the HTML when the Hub is unreachable.
@@ -147,5 +149,5 @@
   setLanguage(root.dataset.language, false);
   applyFilter('all');
   resolveLegacySection();
-  new Set(counters.map((node) => node.dataset.hfCount)).forEach(refreshCount);
+  new Set(resources.map((node) => node.dataset.hfResource)).forEach(refreshCounts);
 })();

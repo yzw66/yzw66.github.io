@@ -150,12 +150,26 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--violet); outlin
 .lead-paper-overview--lfevent { aspect-ratio: 1.35; }
 .lead-paper-overview img { width: 100%; height: 100%; padding: 33px 7px 7px; border-radius: inherit; object-fit: contain; }
 .lead-paper-badge { position: absolute; top: 8px; left: 8px; z-index: 1; max-width: calc(100% - 16px); padding: 5px 13px; border-radius: 999px; background: var(--selected); color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.2; box-shadow: 0 5px 12px rgba(35, 57, 122, 0.16); }
-.lead-paper-info { grid-area: info; min-width: 0; }
+.lead-paper-info { grid-area: info; min-width: 0; container-type: inline-size; }
 .lead-paper h3 { margin: 0; font-size: 17.25px; font-weight: 700; line-height: 1.45; overflow-wrap: break-word; }
 .lead-paper h3 a { color: var(--title-link); text-decoration: none; }
 .lead-paper h3 a:hover { color: var(--violet); text-decoration: underline; }
 .lead-paper-venue { margin: 11px 0 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
 .lead-paper-summary { margin: 10px 0 0; color: var(--text); font-size: 13.5px; line-height: 1.55; }
+.dataset-stats { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 12px; margin-top: 12px; padding: 9px 13px; border: 1px solid var(--control-border); border-radius: 9px; background: var(--control-bg); text-decoration: none; }
+.dataset-stats:hover { border-color: var(--link); }
+.dataset-title { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; }
+.dataset-title span:first-child { font-size: 18px; }
+.dataset-stat { display: grid; grid-template-columns: auto 1fr; gap: 2px 5px; align-items: center; padding-left: 14px; border-left: 1px solid var(--control-border); color: var(--muted); font-size: 11.5px; line-height: 1.25; }
+.dataset-stat svg { width: 15px; height: 15px; color: var(--link); }
+.dataset-stat svg[fill="currentColor"] { color: #e65378; }
+.dataset-stat strong { color: var(--heading); font-size: 17px; font-variant-numeric: tabular-nums; }
+.dataset-stat span { grid-column: 1 / -1; }
+@container (max-width: 415px) {
+  .dataset-stats { grid-template-columns: 1fr 1.6fr; gap: 8px; }
+  .dataset-title { grid-column: 1 / -1; }
+  .dataset-title + .dataset-stat { padding-left: 0; border-left: none; }
+}
 .paper-links { display: flex; flex-wrap: wrap; gap: 5px 18px; margin-top: 10px; font-size: 13px; font-weight: 700; }
 .paper-links a { text-decoration: none; }
 .paper-links a:hover, .paper-links a:focus-visible { text-decoration: underline; }

@@ -11,7 +11,8 @@
       "reference_date": "2026-12-01",
       "date_source": "https://huggingface.co/papers/2611.38972",
       "paper_url": "https://arxiv.org/abs/2611.38972",
-      "project_url": "https://huggingface.co/spaces/SeerRay-Lab/TAE-Bench"
+      "project_url": "https://huggingface.co/spaces/SeerRay-Lab/TAE-Bench",
+      "dataset_url": "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench"
     },
     {
       "paper": "A-RSI",
@@ -106,9 +107,9 @@
   ],
   "hugging_face_counts": {
     "checked_on": "2026-12-30",
-    "note": "These are the fallback values in the HTML. The browser refreshes paper upvotes and Space likes separately.",
+    "note": "Fallback values in the HTML. The browser refreshes paper upvotes and dataset statistics separately. The dataset downloads field is Hugging Face's Downloads last month.",
     "papers/2611.38972": { "upvotes": 23 },
-    "spaces/SeerRay-Lab/TAE-Bench": { "likes": 9 },
+    "datasets/SeerRay-Lab/TAE-Bench": { "likes": 286, "downloads": 2860 },
     "papers/2610.38568": { "upvotes": 67 }
   },
   "author_roles": [
