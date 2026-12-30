@@ -1,9 +1,28 @@
 {
   "checked_on": "2026-10-16",
-  "date_policy": "Acceptance news months use the conference notification schedule; personal email dates have not been verified. Preprint news months use the first arXiv submission date, not acceptance dates.",
+  "date_policy": "Acceptance news months use the conference notification schedule; personal email dates have not been verified. Preprint news months use the first arXiv submission date, not acceptance dates. HF Daily Papers news uses the date the paper was submitted to Hugging Face.",
   "care_note": "The actual CARE acceptance month is not public. ISSRE research decisions can be early (June 15) or final (July 8); other tracks differ. Its news item therefore records the verified July 21 arXiv release and makes no acceptance-month claim. Current accepted status in the publication card is retained.",
   "cikm_note": "The original CIKM 2024 CFP is now a placeholder. The July 16 notification is supported by the contemporaneous CFP mailing-list archive.",
   "news": [
+    {
+      "paper": "TAE-Bench",
+      "displayed_month": "2026-12",
+      "event_basis": "hf-daily-papers",
+      "reference_date": "2026-12-01",
+      "date_source": "https://huggingface.co/papers/2611.38972",
+      "paper_url": "https://arxiv.org/abs/2611.38972",
+      "project_url": "https://huggingface.co/spaces/SeerRay-Lab/TAE-Bench"
+    },
+    {
+      "paper": "A-RSI",
+      "displayed_month": "2026-10",
+      "event_basis": "hf-daily-papers",
+      "reference_date": "2026-10-30",
+      "date_source": "https://huggingface.co/papers/2610.38568",
+      "paper_url": "https://arxiv.org/abs/2610.38568",
+      "rank_source": "https://www.aimodeling.com/news/slug/a-rsi-zero-data-self-improvement",
+      "rank_note": "The October 31 report recorded a #2 position. The October 30 Daily Papers archive currently lists A-RSI at #3."
+    },
     {
       "paper": "OmniStepBench",
       "displayed_month": "2026-09",
@@ -85,7 +104,30 @@
       "paper_url": "https://doi.org/10.1145/3627673.3679537"
     }
   ],
+  "hugging_face_counts": {
+    "checked_on": "2026-12-30",
+    "note": "These are the fallback values in the HTML. The browser refreshes paper upvotes and Space likes separately.",
+    "papers/2611.38972": { "upvotes": 23 },
+    "spaces/SeerRay-Lab/TAE-Bench": { "likes": 9 },
+    "papers/2610.38568": { "upvotes": 67 }
+  },
   "author_roles": [
+    {
+      "paper_id": "2611.38972",
+      "author": "Zhiwei Yang",
+      "role": "Co-first author",
+      "role_zh": "共同第一作者",
+      "source": "https://arxiv.org/html/2611.38972v1",
+      "evidence": "The first four authors share the equal-contribution marker."
+    },
+    {
+      "paper_id": "2610.38568",
+      "author": "Zhiwei Yang",
+      "role": "Co-author",
+      "role_zh": "合作者",
+      "source": "https://arxiv.org/html/2610.38568v1",
+      "evidence": "Zhiwei Yang is fourth. The equal-contribution marker applies to the first three authors."
+    },
     {
       "paper_id": "2609.06059",
       "author": "Zhiwei Yang",
@@ -160,6 +202,14 @@
     }
   ],
   "figure_sources": [
+    {
+      "asset": "assets/images/tae-bench-overview.png",
+      "paper": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+      "source": "https://raw.githubusercontent.com/SeerRay-Lab/TAE-Bench/main/assets/overview.png",
+      "caption": "Overview of TAE-Bench",
+      "width": 2000,
+      "height": 1125
+    },
     {
       "asset": "assets/images/lfevent-overview.png",
       "paper": "Label-Free Contrastive Learning for Open-World Multimodal Social Event Detection",

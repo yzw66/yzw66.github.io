@@ -125,9 +125,27 @@
   };
   window.addEventListener('hashchange', resolveLegacySection);
 
+  // News and publication cards share one request per Hugging Face resource.
+  const counters = [...document.querySelectorAll('[data-hf-count]')];
+  const refreshCount = async (path) => {
+    try {
+      const response = await fetch(`https://huggingface.co/api/${path}`, { referrerPolicy: 'no-referrer' });
+      if (!response.ok) return;
+      const data = await response.json();
+      const count = path.startsWith('papers/') ? data.upvotes : data.likes;
+      if (!Number.isSafeInteger(count) || count < 0) return;
+      counters.forEach((node) => {
+        if (node.dataset.hfCount === path) node.textContent = String(count);
+      });
+    } catch {
+      // Keep the verified counts in the HTML when the Hub is unreachable.
+    }
+  };
+
   document.querySelector('.current-year').textContent = String(new Date().getFullYear());
   setTheme(root.dataset.theme, false);
   setLanguage(root.dataset.language, false);
   applyFilter('all');
   resolveLegacySection();
+  new Set(counters.map((node) => node.dataset.hfCount)).forEach(refreshCount);
 })();
