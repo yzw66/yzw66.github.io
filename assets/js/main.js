@@ -70,6 +70,53 @@
     });
   };
 
+  // Build the bilingual filters from the tags on the featured papers.
+  const areas = document.querySelector('.research-areas');
+  const areaFilters = areas.querySelector('.area-filters');
+  const leadPapers = [...document.querySelectorAll('.lead-paper')];
+  const areaTags = [...document.querySelectorAll('.lead-paper .paper-topic')];
+  const topics = new Map([['', { zh: '全部', papers: new Set(leadPapers) }]]);
+  leadPapers.forEach((paper) => {
+    paper.querySelectorAll('.paper-topic').forEach(({ dataset: { en, zh } }) => {
+      if (!topics.has(en)) topics.set(en, { zh, papers: new Set() });
+      topics.get(en).papers.add(paper);
+    });
+  });
+
+  const filterArea = (key) => {
+    const { papers: matches } = topics.get(key);
+    leadPapers.forEach((paper) => { paper.hidden = !matches.has(paper); });
+    topics.forEach(({ button }, name) => button.setAttribute('aria-pressed', String(name === key)));
+    areaTags.forEach((tag) => tag.setAttribute('aria-pressed', String(tag.dataset.en === key)));
+    areas.querySelector('.area-count').textContent = `${matches.size} / ${leadPapers.length}`;
+    updateActiveSection();
+  };
+
+  topics.forEach((topic, key) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'area-button';
+    button.setAttribute('aria-controls', 'lead-papers');
+    const label = document.createElement('span');
+    label.dataset.en = key || 'All';
+    label.dataset.zh = topic.zh;
+    const count = document.createElement('span');
+    count.className = 'area-button-count';
+    count.textContent = topic.papers.size;
+    button.append(label, count);
+    button.addEventListener('click', () => filterArea(key));
+    topic.button = button;
+    areaFilters.append(button);
+  });
+  areaTags.forEach((tag) => {
+    tag.addEventListener('click', () => {
+      filterArea(tag.dataset.en);
+      topics.get(tag.dataset.en).button.focus({ preventScroll: true });
+      areas.scrollIntoView({ block: 'start' });
+    });
+  });
+  areas.hidden = false;
+
   const applyFilter = (filter) => {
     filterButtons.forEach((button) => {
       const active = button.dataset.filter === filter;
@@ -147,6 +194,7 @@
   document.querySelector('.current-year').textContent = String(new Date().getFullYear());
   setTheme(root.dataset.theme, false);
   setLanguage(root.dataset.language, false);
+  filterArea('');
   applyFilter('all');
   resolveLegacySection();
   new Set(resources.map((node) => node.dataset.hfResource)).forEach(refreshCounts);

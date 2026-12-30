@@ -15,7 +15,7 @@
   <title>Zhiwei Yang | Academic Homepage</title>
   <link rel="canonical" href="https://yzw66.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261230-dataset">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261230-areas">
   <script>
     try {
       const theme = localStorage.getItem('site-theme');
@@ -169,7 +169,14 @@
       <section class="content-section section-anchor" id="selected-work" aria-labelledby="selected-title">
         <h2 class="section-title" id="selected-title"><svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m13 3 2.5 6.5L22 12l-6.5 2.5L13 21l-2.5-6.5L4 12l6.5-2.5L13 3ZM4 2v4M2 4h4M3 18v4M1 20h4"></path></svg><span data-en="First / Co-first / Corresponding Author Papers" data-zh="一作/共一/通讯论文">First / Co-first / Corresponding Author Papers</span></h2>
         <div class="publication-section-links"><a href="#publications" data-en="View all publications ↓" data-zh="查看完整论文列表 ↓">View all publications ↓</a></div>
-        <div class="lead-paper-list">
+        <div class="research-areas" role="group" aria-labelledby="areas-title" hidden>
+          <div class="areas-heading">
+            <h3 id="areas-title" data-en="Research Areas" data-zh="研究方向">Research Areas</h3>
+            <span class="area-result" role="status"><span class="area-count"></span><span data-en=" papers" data-zh=" 篇论文"> papers</span></span>
+          </div>
+          <div class="area-filters"></div>
+        </div>
+        <div class="lead-paper-list" id="lead-papers">
           <article class="lead-paper">
             <a class="lead-paper-overview lead-paper-overview--detailed" href="assets/images/tae-bench-overview.png" target="_blank" rel="noopener noreferrer">
               <span class="lead-paper-badge">arXiv 2026</span>
@@ -179,8 +186,9 @@
               <h3><a href="https://arxiv.org/abs/2611.38972" target="_blank" rel="noopener noreferrer">Beyond Task Success: A Tool-Use Agent Efficiency Benchmark</a></h3>
               <p class="lead-paper-venue" data-en="arXiv preprint, 2026" data-zh="arXiv 预印本，2026">arXiv preprint, 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-en="Agent Evaluation" data-zh="智能体评测">Agent Evaluation</li>
-                <li class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</li>
+                <li><button type="button" class="paper-topic" data-en="Agent Evaluation" data-zh="智能体评测">Agent Evaluation</button></li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</button></li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="TAE-Bench tests agents on 191 multimodal tasks. It checks the final answer and uses evidence graphs to identify which tool calls helped solve each task." data-zh="TAE-Bench 包含 191 个多模态任务，既检查智能体的最终答案，也通过证据图判断哪些工具调用对解题有帮助。">TAE-Bench tests agents on 191 multimodal tasks. It checks the final answer and uses evidence graphs to identify which tool calls helped solve each task.</p>
               <a class="dataset-stats" href="https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench" data-hf-resource="datasets/SeerRay-Lab/TAE-Bench" target="_blank" rel="noopener noreferrer">
@@ -211,8 +219,8 @@
               <h3><a href="https://arxiv.org/abs/2609.06059" target="_blank" rel="noopener noreferrer">OmniStepBench: Deployment-Aware Agent Evaluation across Modalities and Task Complexity</a></h3>
               <p class="lead-paper-venue" data-en="arXiv preprint, 2026" data-zh="arXiv 预印本，2026">arXiv preprint, 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-en="Agent Evaluation" data-zh="智能体评测">Agent Evaluation</li>
-                <li class="paper-topic" data-tone="teal" data-en="Multimodal Benchmarks" data-zh="多模态基准">Multimodal Benchmarks</li>
+                <li><button type="button" class="paper-topic" data-en="Agent Evaluation" data-zh="智能体评测">Agent Evaluation</button></li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Builds a deployment-aware benchmark that evaluates text and multimodal agents across task complexity while jointly considering accuracy and cost." data-zh="构建面向部署的智能体评测基准，在不同任务复杂度下综合考察文本与多模态智能体的准确率和成本。">Builds a deployment-aware benchmark that evaluates text and multimodal agents across task complexity while jointly considering accuracy and cost.</p>
             </div>
@@ -226,8 +234,9 @@
               <h3><a href="https://arxiv.org/abs/2609.03493" target="_blank" rel="noopener noreferrer">Making Every Tool Call Count: Necessary Tool-Evidence Path Rewards for Agentic Vision-Language Models</a></h3>
               <p class="lead-paper-venue" data-en="arXiv preprint, 2026" data-zh="arXiv 预印本，2026">arXiv preprint, 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-tone="teal" data-en="Multimodal Agents" data-zh="多模态智能体">Multimodal Agents</li>
-                <li class="paper-topic" data-en="Tool Use" data-zh="工具调用">Tool Use</li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</button></li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</button></li>
+                <li><button type="button" class="paper-topic" data-tone="amber" data-en="Reinforcement Learning" data-zh="强化学习">Reinforcement Learning</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Introduces NTEP-R, which rewards necessary tool-evidence paths to improve tool-use efficiency and reliability in agentic vision-language models." data-zh="提出 NTEP-R，以必要的工具—证据路径奖励提升视觉语言智能体的工具调用效率与可靠性。">Introduces NTEP-R, which rewards necessary tool-evidence paths to improve tool-use efficiency and reliability in agentic vision-language models.</p>
             </div>
@@ -241,8 +250,8 @@
               <h3><a href="https://arxiv.org/abs/2608.25531" target="_blank" rel="noopener noreferrer">ClueWeaver: Reward-Guided Dual-Agent Evidence Reasoning for Compact LLMs on Literary Long Narratives</a></h3>
               <p class="lead-paper-venue">International Conference on Neural Information Processing (ICONIP), 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-en="Multi-agent Reasoning" data-zh="多智能体推理">Multi-agent Reasoning</li>
-                <li class="paper-topic" data-tone="teal" data-en="Long-context QA" data-zh="长文本问答">Long-context QA</li>
+                <li><button type="button" class="paper-topic" data-en="Agent Reasoning" data-zh="智能体推理">Agent Reasoning</button></li>
+                <li><button type="button" class="paper-topic" data-tone="amber" data-en="Reinforcement Learning" data-zh="强化学习">Reinforcement Learning</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Uses reward-guided Finder and Interpreter agents to help compact LLMs reason over evidence in long literary narratives." data-zh="通过奖励引导的 Finder 与 Interpreter 双智能体，帮助紧凑型大模型在长篇文学文本中开展证据推理。">Uses reward-guided Finder and Interpreter agents to help compact LLMs reason over evidence in long literary narratives.</p>
             </div>
@@ -256,8 +265,9 @@
               <h3><a href="https://arxiv.org/abs/2607.19935" target="_blank" rel="noopener noreferrer">MOF-Sleuth: Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing</a></h3>
               <p class="lead-paper-venue" data-en="arXiv preprint, 2026" data-zh="arXiv 预印本，2026">arXiv preprint, 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-tone="teal" data-en="AI for Science" data-zh="AI for Science">AI for Science</li>
-                <li class="paper-topic" data-tone="amber" data-en="Reinforcement Learning" data-zh="强化学习">Reinforcement Learning</li>
+                <li><button type="button" class="paper-topic" data-en="Agent Reasoning" data-zh="智能体推理">Agent Reasoning</button></li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</button></li>
+                <li><button type="button" class="paper-topic" data-tone="amber" data-en="Reinforcement Learning" data-zh="强化学习">Reinforcement Learning</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Aligns an agent with tool-grounded rewards to produce explainable, fine-grained audits of metal-organic framework CIF files." data-zh="以工具可验证的奖励对齐智能体，实现对金属有机框架 CIF 文件的可解释细粒度审计。">Aligns an agent with tool-grounded rewards to produce explainable, fine-grained audits of metal-organic framework CIF files.</p>
             </div>
@@ -271,8 +281,8 @@
               <h3><a href="https://arxiv.org/abs/2607.21642" target="_blank" rel="noopener noreferrer">CARE: Pre-Execution Command Verification for Shell-Executing LLM Agents</a></h3>
               <p class="lead-paper-venue">IEEE International Symposium on Software Reliability Engineering (ISSRE), 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-en="AI Agents" data-zh="AI Agent">AI Agents</li>
-                <li class="paper-topic" data-tone="violet" data-en="Agent Safety" data-zh="智能体安全">Agent Safety</li>
+                <li><button type="button" class="paper-topic" data-tone="violet" data-en="Agent Safety" data-zh="智能体安全">Agent Safety</button></li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Verifies shell commands before execution through canonicalization, attribution, and resolution to reduce unsafe actions by LLM agents." data-zh="通过命令规范化、归因与解析，在执行前验证 Shell 命令，降低大模型智能体执行危险操作的风险。">Verifies shell commands before execution through canonicalization, attribution, and resolution to reduce unsafe actions by LLM agents.</p>
             </div>
@@ -286,8 +296,8 @@
               <h3><a href="https://arxiv.org/abs/2606.15088" target="_blank" rel="noopener noreferrer">When the Same Musical Knowledge Forgets Differently: A Clean Probe of Pathway-Dependent Forgetting</a></h3>
               <p class="lead-paper-venue" data-en="arXiv preprint, 2026" data-zh="arXiv 预印本，2026">arXiv preprint, 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</li>
-                <li class="paper-topic" data-tone="amber" data-en="Knowledge Forgetting" data-zh="知识遗忘">Knowledge Forgetting</li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</button></li>
+                <li><button type="button" class="paper-topic" data-tone="amber" data-en="Knowledge Forgetting" data-zh="知识遗忘">Knowledge Forgetting</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Probes why the same musical knowledge is forgotten differently when acquired through text versus music pathways in multimodal models." data-zh="在知识内容一致的条件下，探究多模态模型经文本与音乐路径习得的知识为何呈现不同遗忘模式。">Probes why the same musical knowledge is forgotten differently when acquired through text versus music pathways in multimodal models.</p>
             </div>
@@ -301,8 +311,9 @@
               <h3><a href="https://doi.org/10.1609/aaai.v40i19.38647" target="_blank" rel="noopener noreferrer">Structural Entropy Guided Incremental Learning for Open-World Multimodal Social Event Detection</a></h3>
               <p class="lead-paper-venue">AAAI Conference on Artificial Intelligence, 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-tone="teal" data-en="Multimodal Event Detection" data-zh="多模态事件检测">Multimodal Event Detection</li>
-                <li class="paper-topic" data-tone="amber" data-en="Incremental Learning" data-zh="增量学习">Incremental Learning</li>
+                <li><button type="button" class="paper-topic" data-en="Social Event Detection" data-zh="社交事件检测">Social Event Detection</button></li>
+                <li><button type="button" class="paper-topic" data-tone="violet" data-en="Structural Entropy" data-zh="结构熵">Structural Entropy</button></li>
+                <li><button type="button" class="paper-topic" data-tone="amber" data-en="Contrastive Learning" data-zh="对比学习">Contrastive Learning</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Uses structural-entropy-guided noise filtering and incremental contrastive learning to continually discover multimodal social events in an open world." data-zh="以结构熵引导噪声过滤与增量对比学习，持续发现开放世界中的多模态社交事件。">Uses structural-entropy-guided noise filtering and incremental contrastive learning to continually discover multimodal social events in an open world.</p>
             </div>
@@ -316,8 +327,9 @@
               <h3><a href="https://doi.org/10.1145/3773966.3777919" target="_blank" rel="noopener noreferrer">Label-Free Contrastive Learning for Open-World Multimodal Social Event Detection</a></h3>
               <p class="lead-paper-venue">ACM Web Search and Data Mining (WSDM), 2026</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-tone="teal" data-en="Multimodal Event Detection" data-zh="多模态事件检测">Multimodal Event Detection</li>
-                <li class="paper-topic" data-tone="amber" data-en="Contrastive Learning" data-zh="对比学习">Contrastive Learning</li>
+                <li><button type="button" class="paper-topic" data-en="Social Event Detection" data-zh="社交事件检测">Social Event Detection</button></li>
+                <li><button type="button" class="paper-topic" data-tone="amber" data-en="Contrastive Learning" data-zh="对比学习">Contrastive Learning</button></li>
+                <li><button type="button" class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Constructs positive pairs with a multimodal large language model and learns label-free representations that generalize to unseen social events." data-zh="借助多模态大模型构造正样本对，在无标签条件下学习可泛化到未知社交事件的表征。">Constructs positive pairs with a multimodal large language model and learns label-free representations that generalize to unseen social events.</p>
             </div>
@@ -331,8 +343,8 @@
               <h3><a href="https://doi.org/10.1145/3627673.3679537" target="_blank" rel="noopener noreferrer">Adaptive Differentially Private Structural Entropy Minimization for Unsupervised Social Event Detection</a></h3>
               <p class="lead-paper-venue">ACM Information and Knowledge Management (CIKM), 2024</p>
               <ul class="paper-topics">
-                <li class="paper-topic" data-en="Structural Entropy" data-zh="结构熵">Structural Entropy</li>
-                <li class="paper-topic" data-tone="violet" data-en="Differential Privacy" data-zh="差分隐私">Differential Privacy</li>
+                <li><button type="button" class="paper-topic" data-en="Social Event Detection" data-zh="社交事件检测">Social Event Detection</button></li>
+                <li><button type="button" class="paper-topic" data-tone="violet" data-en="Structural Entropy" data-zh="结构熵">Structural Entropy</button></li>
               </ul>
               <p class="lead-paper-summary" data-en="Combines adaptive differential privacy with structural entropy minimization for privacy-preserving unsupervised social event detection." data-zh="将自适应差分隐私与结构熵最小化结合，实现兼顾隐私保护与检测效果的无监督社交事件检测。">Combines adaptive differential privacy with structural entropy minimization for privacy-preserving unsupervised social event detection.</p>
             </div>
@@ -361,6 +373,7 @@
   <ul class="paper-topics">
     <li class="paper-topic" data-en="Agent Evaluation" data-zh="智能体评测">Agent Evaluation</li>
     <li class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</li>
+    <li class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</li>
   </ul>
   <div class="paper-links">
     <a href="https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench" data-hf-resource="datasets/SeerRay-Lab/TAE-Bench" target="_blank" rel="noopener noreferrer"><span data-en="TAE-Bench Dataset" data-zh="TAE-Bench 数据集">TAE-Bench Dataset</span> · <span data-hf-count="likes">286</span><span data-en=" likes · " data-zh=" 个赞 · 近一个月下载 "> likes · </span><span data-hf-count="downloads">2,860</span><span data-en=" downloads last month" data-zh=" 次"> downloads last month</span></a>
@@ -385,37 +398,41 @@
 <li class="publication-item" data-year="2026"><h4><a href="https://arxiv.org/abs/2609.06059" target="_blank" rel="noopener noreferrer">OmniStepBench: Deployment-Aware Agent Evaluation across Modalities and Task Complexity</a></h4><p>Y. Liu, Z. Liu, <strong class="self-author">Z. Yang</strong>, S. Zhang, Z. Deng, T. Huang, Z. Luo, L. Jiang, Y. Liu, P. Fu</p><p>arXiv preprint arXiv:2609.06059 <span data-en="· Previously DAREBench" data-zh="· 原名 DAREBench">· Previously DAREBench</span></p>
   <ul class="paper-topics">
     <li class="paper-topic" data-en="Agent Evaluation" data-zh="智能体评测">Agent Evaluation</li>
-    <li class="paper-topic" data-tone="teal" data-en="Multimodal Benchmarks" data-zh="多模态基准">Multimodal Benchmarks</li>
+    <li class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</li>
   </ul>
 </li>
 <li class="publication-item" data-year="2026"><h4><a href="https://arxiv.org/abs/2609.03493" target="_blank" rel="noopener noreferrer">Making Every Tool Call Count: Necessary Tool-Evidence Path Rewards for Agentic Vision-Language Models</a></h4><p>X. Long, Y. Liu, <strong class="self-author">Z. Yang</strong>, H. Feng, S. Zhang, B. Poczos, C. Jiang, Z. Luo, L. Jiang, P. Fu</p><p>arXiv preprint arXiv:2609.03493</p>
   <ul class="paper-topics">
-    <li class="paper-topic" data-tone="teal" data-en="Multimodal Agents" data-zh="多模态智能体">Multimodal Agents</li>
-    <li class="paper-topic" data-en="Tool Use" data-zh="工具调用">Tool Use</li>
+    <li class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</li>
+    <li class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</li>
+    <li class="paper-topic" data-tone="amber" data-en="Reinforcement Learning" data-zh="强化学习">Reinforcement Learning</li>
   </ul>
 </li>
 <li class="publication-item" data-year="2026"><h4><a href="https://arxiv.org/abs/2608.25531" target="_blank" rel="noopener noreferrer">ClueWeaver: Reward-Guided Dual-Agent Evidence Reasoning for Compact LLMs on Literary Long Narratives</a></h4><p>J. Zhu, <strong class="self-author">Z. Yang</strong>, W. Zhang, J. Zhao, Q. You, F. Wang, Z. Deng, H. Yang, Y. Liu, J. B. Hong</p><p>International Conference on Neural Information Processing (ICONIP), 2026</p>
   <ul class="paper-topics">
-    <li class="paper-topic" data-en="Multi-agent Reasoning" data-zh="多智能体推理">Multi-agent Reasoning</li>
-    <li class="paper-topic" data-tone="teal" data-en="Long-context QA" data-zh="长文本问答">Long-context QA</li>
+    <li class="paper-topic" data-en="Agent Reasoning" data-zh="智能体推理">Agent Reasoning</li>
+    <li class="paper-topic" data-tone="amber" data-en="Reinforcement Learning" data-zh="强化学习">Reinforcement Learning</li>
   </ul>
 </li>
 <li class="publication-item" data-year="2026"><h4><a href="https://arxiv.org/abs/2607.19935" target="_blank" rel="noopener noreferrer">MOF-Sleuth: Tool-Grounded Reward Alignment for Explainable Fine-Grained MOF CIF Auditing</a></h4><p>Y. Liu, <strong class="self-author">Z. Yang</strong>, D. Guo, K. Peng, F. Yuan, C. Cao, C. Li, Z. Ma, Y. Liu, G. Zhao</p><p>arXiv preprint arXiv:2607.19935</p>
   <ul class="paper-topics">
-    <li class="paper-topic" data-tone="teal" data-en="AI for Science" data-zh="AI for Science">AI for Science</li>
+    <li class="paper-topic" data-en="Agent Reasoning" data-zh="智能体推理">Agent Reasoning</li>
+    <li class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</li>
     <li class="paper-topic" data-tone="amber" data-en="Reinforcement Learning" data-zh="强化学习">Reinforcement Learning</li>
   </ul>
 </li>
 <li class="publication-item" data-year="2026"><h4><a href="https://doi.org/10.1145/3773966.3777919" target="_blank" rel="noopener noreferrer">Label-Free Contrastive Learning for Open-World Multimodal Social Event Detection</a></h4><p><strong class="self-author">Z. Yang</strong>, H. Qin, H. Peng, X. Yu, L. Sun, L. Jiang</p><p>The Nineteenth ACM International Conference on Web Search and Data Mining (WSDM)</p>
   <ul class="paper-topics">
-    <li class="paper-topic" data-tone="teal" data-en="Multimodal Event Detection" data-zh="多模态事件检测">Multimodal Event Detection</li>
+    <li class="paper-topic" data-en="Social Event Detection" data-zh="社交事件检测">Social Event Detection</li>
     <li class="paper-topic" data-tone="amber" data-en="Contrastive Learning" data-zh="对比学习">Contrastive Learning</li>
+    <li class="paper-topic" data-tone="teal" data-en="Multimodal LLMs" data-zh="多模态大模型">Multimodal LLMs</li>
   </ul>
 </li>
 <li class="publication-item" data-year="2026"><h4><a href="https://doi.org/10.1609/aaai.v40i19.38647" target="_blank" rel="noopener noreferrer">Structural Entropy Guided Incremental Learning for Open-World Multimodal Social Event Detection</a></h4><p><strong class="self-author">Z. Yang</strong>, H. Qin, X. Yu, H. Peng, L. Jiang, L. Sun, Z. Yang</p><p>Proceedings of the AAAI Conference on Artificial Intelligence</p>
   <ul class="paper-topics">
-    <li class="paper-topic" data-tone="teal" data-en="Multimodal Event Detection" data-zh="多模态事件检测">Multimodal Event Detection</li>
-    <li class="paper-topic" data-tone="amber" data-en="Incremental Learning" data-zh="增量学习">Incremental Learning</li>
+    <li class="paper-topic" data-en="Social Event Detection" data-zh="社交事件检测">Social Event Detection</li>
+    <li class="paper-topic" data-tone="violet" data-en="Structural Entropy" data-zh="结构熵">Structural Entropy</li>
+    <li class="paper-topic" data-tone="amber" data-en="Contrastive Learning" data-zh="对比学习">Contrastive Learning</li>
   </ul>
 </li>
 <li class="publication-item" data-year="2026"><h4><a href="https://arxiv.org/abs/2606.15088" target="_blank" rel="noopener noreferrer">When the Same Musical Knowledge Forgets Differently: A Clean Probe of Pathway-Dependent Forgetting</a></h4><p>Y. Liu, <strong class="self-author">Z. Yang</strong>, W. Zhang, C. Cao, F. Yuan, K. Peng, H. Qin, L. Jiang, J. B. Hong, et al.</p><p>arXiv preprint arXiv:2606.15088</p>
@@ -426,8 +443,8 @@
 </li>
 <li class="publication-item" data-year="2026"><h4><a href="https://arxiv.org/abs/2607.21642" target="_blank" rel="noopener noreferrer">CARE: Pre-Execution Command Verification for Shell-Executing LLM Agents</a></h4><p>Y. Liu, W. Zhang, <strong class="self-author">Z. Yang</strong>, Z. Zhang, H. Feng, X. Wang, P. Qiu, Y. Liu, et al.</p><p>IEEE International Symposium on Software Reliability Engineering (ISSRE), 2026</p>
   <ul class="paper-topics">
-    <li class="paper-topic" data-en="AI Agents" data-zh="AI Agent">AI Agents</li>
     <li class="paper-topic" data-tone="violet" data-en="Agent Safety" data-zh="智能体安全">Agent Safety</li>
+    <li class="paper-topic" data-tone="teal" data-en="Tool Use" data-zh="工具调用">Tool Use</li>
   </ul>
 </li>
 </ul></div>
@@ -448,8 +465,8 @@
 <div class="publication-group" data-year="2024"><h3 class="year-heading">2024</h3><ul class="publication-list">
 <li class="publication-item" data-year="2024"><h4><a href="https://doi.org/10.1145/3627673.3679537" target="_blank" rel="noopener noreferrer">Adaptive Differentially Private Structural Entropy Minimization for Unsupervised Social Event Detection</a></h4><p><strong class="self-author">Z. Yang</strong>, Y. Wei, H. Li, Q. Li, L. Jiang, L. Sun, X. Yu, C. Hu, H. Peng</p><p>The 33rd ACM International Conference on Information and Knowledge Management (CIKM)</p>
   <ul class="paper-topics">
-    <li class="paper-topic" data-en="Structural Entropy" data-zh="结构熵">Structural Entropy</li>
-    <li class="paper-topic" data-tone="violet" data-en="Differential Privacy" data-zh="差分隐私">Differential Privacy</li>
+    <li class="paper-topic" data-en="Social Event Detection" data-zh="社交事件检测">Social Event Detection</li>
+    <li class="paper-topic" data-tone="violet" data-en="Structural Entropy" data-zh="结构熵">Structural Entropy</li>
   </ul>
 </li>
 <li class="publication-item" data-year="2024"><h4><a href="https://doi.org/10.1109/HPCC64274.2024.00148" target="_blank" rel="noopener noreferrer">GenHMD: Enhancing Hateful Meme Detection with Generated Rationale from Multimodal Large Language Models</a></h4><p>H. Qin, <strong class="self-author">Z. Yang</strong>, C. Tong, L. Jiang</p><p>IEEE International Conference on High Performance Computing and Communications (HPCC)</p>
@@ -612,6 +629,6 @@
     </div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><p>© <span class="current-year">2026</span> Zhiwei Yang</p><a href="#top" data-en="Back to top ↑" data-zh="返回顶部 ↑">Back to top ↑</a></div></footer>
-  <script src="assets/js/main.js?v=20261230-dataset" defer></script>
+  <script src="assets/js/main.js?v=20261230-areas" defer></script>
 </body>
 </html>
